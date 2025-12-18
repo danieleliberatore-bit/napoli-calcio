@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SSC Napoli – Pagina Fan</title>
+  <meta name="description" content="Pagina fan dedicata alla SSC Napoli: storia, trofei, giocatori, stadio e news." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --azzurro:#3da5ff;
+      --blu:#002b55;
+      --bianco:#ffffff;
+      --grigio:#f4f6f8;
+      --testo:#14202a;
+      --accento:#00c4b3;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0}
+    body{
+      font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color:var(--testo);
+      background:linear-gradient(180deg,#eaf6ff 0%, #ffffff 40%);
+    }
+    a{color:var(--azzurro);text-decoration:none}
+    a:hover{text-decoration:underline}
+    header{
+      background:linear-gradient(135deg, var(--blu) 0%, #064a8f 100%);
+      color:var(--bianco);
+      padding:32px 20px;
+      position:sticky;
+      top:0;
+      z-index:10;
+      border-bottom: 2px solid rgba(255,255,255,0.15);
+    }
+    .container{max-width:1100px;margin:0 auto;padding:0 20px}
+    .brand{
+      display:flex;align-items:center;gap:16px;flex-wrap:wrap
+    }
+    .logo{
+      width:44px;height:44px;border-radius:50%;
+      display:grid;place-items:center;
+      background:radial-gradient(circle at 30% 30%, #4cc1ff 0%, #0c74c9 70%, #094d83 100%);
+      box-shadow:0 6px 16px rgba(0,0,0,0.25) inset, 0 3px 12px rgba(0,0,0,0.25);
+      color:#eaf7ff;font-weight:800
+    }
+    nav{margin-top:16px;display:flex;gap:14px;flex-wrap:wrap}
+    nav a{
+      color:#eaf7ff;background:rgba(255,255,255,0.12);
+      padding:8px 12px;border-radius:10px;font-weight:600
+    }
+    nav a:hover{background:rgba(255,255,255,0.22)}
+    .hero{
+      padding:36px 0 18px;
+      display:grid;grid-template-columns:1.2fr 1fr;gap:24px
+    }
+    .hero-card{
+      background:var(--bianco);
+      border-radius:18px;
+      padding:24px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.08);
+      border:1px solid #e6edf5
+    }
+    .badge{
+      display:inline-block;background:var(--azzurro);color:white;
+      padding:6px 10px;border-radius:999px;font-weight:700;font-size:12px;letter-spacing:0.4px
+    }
+    .cta{
+      margin-top:14px;display:flex;gap:12px;flex-wrap:wrap
+    }
+    .btn{
+      background:var(--blu);color:white;border:none;border-radius:12px;
+      padding:10px 14px;font-weight:700;cursor:pointer
+    }
+    .btn.alt{background:var(--accento)}
+    .grid{
+      display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:28px 0
+    }
+    .card{
+      background:var(--bianco);border:1px solid #e6edf5;border-radius:16px;
+      padding:18px;box-shadow:0 8px 22px rgba(0,0,0,0.06)
+    }
+    .card h3{margin:0 0 8px;font-size:18px}
+    .card p{margin:0 0 10px;color:#444}
+    section{padding:28px 0}
+    .section-title{
+      font-size:22px;margin:0 0 10px;display:flex;align-items:center;gap:10px
+    }
+    .section-title::before{
+      content:"";width:10px;height:10px;border-radius:2px;background:var(--azzurro)
+    }
+    .list{display:grid;gap:10px}
+    .list li{background:var(--grigio);padding:12px;border-radius:10px}
+    .stats{
+      display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:12px
+    }
+    .stat{
+      background:var(--bianco);border:1px solid #e6edf5;border-radius:14px;
+      padding:16px;text-align:center
+    }
+    .stat .num{font-size:22px;font-weight:800;color:var(--blu)}
+    footer{
+      background:#0a1d35;color:#cfe6ff;padding:24px 20px;margin-top:24px
+    }
+    .credits{font-size:12px;opacity:0.8}
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .grid{grid-template-columns:1fr 1fr}
+      .stats{grid-template-columns:1fr 1fr}
+    }
+    @media (max-width:560px){
+      .grid{grid-template-columns:1fr}
+      nav{gap:8px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand">
+        <div class="logo">N</div>
+        <div>
+          <h1 style="margin:0;">SSC Napoli</h1>
+          <p style="margin:4px 0 0;opacity:0.9">Passione azzurra: storia, trofei e futuro.</p>
+        </div>
+      </div>
+      <nav aria-label="Navigazione principale">
+        <a href="#storia">Storia</a>
+        <a href="#trofei">Trofei</a>
+        <a href="#giocatori">Giocatori</a>
+        <a href="#stadio">Stadio</a>
+        <a href="#news">News</a>
+        <a href="#contatti">Contatti</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" aria-label="Sezione introduttiva">
+      <div class="hero-card">
+        <span class="badge">Azzurri dal 1926</span>
+        <h2 style="margin:10px 0 8px;">Benvenuto nella pagina fan del Napoli</h2>
+        <p>
+          Qui trovi una panoramica della Società Sportiva Calcio Napoli: le origini, i successi, i protagonisti
+          e le ultime novità. Un punto di ritrovo per chi vive il calcio con cuore e identità partenopea.
+        </p>
+        <div class="cta">
+          <button class="btn" onclick="document.getElementById('trofei').scrollIntoView({behavior:'smooth'})">Vedi trofei</button>
+          <button class="btn alt" onclick="document.getElementById('news').scrollIntoView({behavior:'smooth'})">Ultime news</button>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h3 style="margin-top:0;">Statistiche rapide</h3>
+        <div class="stats">
+          <div class="stat"><div class="num">3</div><div>Scudetti</div></div>
+          <div class="stat"><div class="num">7</div><div>Coppe Italia</div></div>
+          <div class="stat"><div class="num">2</div><div>Supercoppe</div></div>
+          <div class="stat"><div class="num">1</div><div>Titolo europeo</div></div>
+        </div>
+        <p style="margin-top:10px;color:#4a4a4a">
+          Dati storici indicativi. Aggiorna con risultati ufficiali stagione per stagione.
+        </p>
+      </div>
+    </section>
+
+    <section id="storia">
+      <h2 class="section-title">Storia del club</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Origini</h3>
+          <p>
+            La SSC Napoli nasce nel 1926, evoluzione del calcio cittadino che aveva già radici all’inizio del secolo.
+            Nel corso dei decenni, il club ha costruito un’identità unica, legata alla città e alla sua cultura.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Era Maradona</h3>
+          <p>
+            Tra gli anni ’80 e ’90, l’arrivo di Diego Armando Maradona segna un’epoca irripetibile, con trionfi
+            che hanno reso il Napoli un simbolo mondiale.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Rinascita recente</h3>
+          <p>
+            Dalla metà degli anni 2000, il club torna stabilmente ai vertici, con partecipazioni europee e
+            un progetto sportivo moderno culminato in nuovi titoli.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="trofei">
+      <h2 class="section-title">Trofei principali</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Campionato</h3>
+          <p>Scudetti vinti: 1986–87, 1989–90, 2022–23, 2024-2025.</p>
+        </div>
+        <div class="card">
+          <h3>Coppa Italia</h3>
+          <p>Più titoli conquistati in epoche diverse, con finali memorabili e rivalità storiche.</p>
+        </div>
+        <div class="card">
+          <h3>Supercoppa</h3>
+          <p>Successi che hanno inaugurato stagioni esaltanti e consolidato l’immagine del club.</p>
+        </div>
+        <div class="card">
+          <h3>Europa</h3>
+          <p>Coppa UEFA 1988–89. Presenze costanti in Champions ed Europa League negli ultimi anni.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="giocatori">
+      <h2 class="section-title">Giocatori iconici</h2>
+      <ul class="list" aria-label="Elenco giocatori iconici">
+        <li><strong>Diego Armando Maradona:</strong> emblema dell’era d’oro, talento e leadership senza eguali.</li>
+        <li><strong>Marek Hamšík:</strong> simbolo di continuità e recordman di gol e presenze in epoca moderna.</li>
+        <li><strong>Lorenzo Insigne:</strong> tecnica e appartenenza, legame profondo con la città.</li>
+        <li><strong>Kalidou Koulibaly:</strong> pilastro difensivo, carisma e solidità.</li>
+        <li><strong>Dries Mertens:</strong> estro e gol decisivi, amatissimo dai tifosi.</li>
+      </ul>
+    </section>
+
+    <section id="stadio">
+      <h2 class="section-title">Stadio Diego Armando Maradona</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>La casa degli azzurri</h3>
+          <p>
+            Lo stadio del quartiere Fuorigrotta è teatro di notti memorabili e coreografie spettacolari.
+            La denominazione attuale onora il più grande simbolo della storia del club.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Atmosfera</h3>
+          <p>
+            La tifoseria partenopea è famosa per calore e creatività: un dodicesimo uomo che fa la differenza.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="news">
+      <h2 class="section-title">News e aggiornamenti</h2>
+      <div class="card">
+        <p>
+          Inserisci qui le ultime notizie: risultati, calendario, mercato, comunicati e contenuti social.
+        </p>
+        <form onsubmit="event.preventDefault(); addNews();">
+          <label for="news-input" style="display:block;margin-bottom:8px;font-weight:600">Aggiungi una news:</label>
+          <input id="news-input" type="text" placeholder="Scrivi una notizia..." style="width:100%;padding:10px;border:1px solid #d7dee6;border-radius:10px">
+          <button class="btn" style="margin-top:10px">Pubblica</button>
+        </form>
+        <ul id="news-list" class="list" style="margin-top:12px"></ul>
+      </div>
+    </section>
+
+    <section id="contatti">
+      <h2 class="section-title">Contatti e social</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Community</h3>
+          <p>Partecipa a forum, gruppi e fan club locali per condividere passione e iniziative.</p>
+        </div>
+        <div class="card">
+          <h3>Social</h3>
+          <p>Collega i profili ufficiali e le pagine fan per seguire live il mondo azzurro.</p>
+        </div>
+        <div class="card">
+          <h3>Eventi</h3>
+          <p>Raduni, trasferte e viewing parties: vivi il Napoli insieme ad altri tifosi.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <div class="container">
+      <p class="credits">
+        Pagina fan non ufficiale. Aggiorna i contenuti con fonti verificate. © Azzurri
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    function addNews(){
+      const input = document.getElementById('news-input');
+      const text = input.value.trim();
+      if(!text) return;
+      const li = document.createElement('li');
+      const now = new Date();
+      const stamp = now.toLocaleString('it-IT', {
+        day:'2-digit', month:'2-digit', year:'numeric',
+        hour:'2-digit', minute:'2-digit'
+      });
+      li.innerHTML = `<strong>${stamp}:</strong> ${text}`;
+      document.getElementById('news-list').prepend(li);
+      input.value = '';
+    }
+  </script>
+</body>
+</html>
